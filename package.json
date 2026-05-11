@@ -1,0 +1,18 @@
+{
+  "name": "buddha-chat-v3-clean",
+  "version": "3.0.1",
+  "description": "Clean PWA messenger MVP with chats, push and WebRTC calls",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node server.js" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "helmet": "^8.0.0",
+    "socket.io": "^4.8.1",
+    "uuid": "^11.0.5",
+    "web-push": "^3.6.7"
+  },
+  "engines": { "node": ">=20" }
+}
